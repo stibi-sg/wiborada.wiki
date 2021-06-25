@@ -29,4 +29,10 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 </cit>
 ```
 
+### Seitenumbrüche
+
+```xml
+<pb ed="S" n="130ra"/>
+```
+
 
