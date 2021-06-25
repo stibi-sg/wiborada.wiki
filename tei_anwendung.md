@@ -32,7 +32,11 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 ### Seiten- und Spaltenumbrüche
 
 ```xml
-<pb ed="S" n="130ra" facs="http://digital.wlb-stuttgart.de/purl/bsz332502295/page/261"/>
+<pb ed="S" facs="http://digital.wlb-stuttgart.de/purl/bsz332502295/page/261"/>
+<cb ed="S" n="130ra"/>
+... 
+<cb ed="S" n="130rb"/>
+...
 ```
 
 
