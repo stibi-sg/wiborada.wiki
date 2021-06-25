@@ -21,7 +21,7 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 ```xml
 <cit xml:id="Lc_10.38-40">
   <bibl>
-    <title>Lc 10,38–40</title>
+    Lc 10,38–40
   </bibl>
   <quote>
    ... text ...
