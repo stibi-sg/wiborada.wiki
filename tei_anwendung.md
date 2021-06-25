@@ -1,0 +1,17 @@
+### Literaturangaben im Text
+
+#### `@xml:id`
+
+Ersetze: Leerzeichen mit Unterstrich, Punkt für Komma, Bindestrich bleibt Bindestrich
+
+```
+Prv 31,27 => Prv_31.27
+```  
+
+#### `<seg>` mit `@source` und `@type`
+
+im Text: "cf. Lc 10,30-40" wird zu:
+
+```xml
+<seg type="cf" source="Lc_10.38-40">...</seg>
+```
