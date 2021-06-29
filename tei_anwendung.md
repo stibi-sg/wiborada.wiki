@@ -41,16 +41,22 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 
 ### Übersetzung
 
+vgl. [TEI O5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SACSAL)
+
 ```
 <text>
   <group>
     <text type="source" xml:lang="lat">
       <body>
-        <div xml:id="s.I.1">...</div>
+        <div>
+          <seg xml:id="s.I.1">...</seg>
+        </div>
     </text>
-    <text type="translation xml:lang="de">
+    <text type="translation" xml:lang="de">
       <body>
-        <div xml:id="t.I.1">...</div>
+        <div>
+          <seg corresp="s.I.1">...</seg>
+        </div>
     </text>
   </group>
 </text>
