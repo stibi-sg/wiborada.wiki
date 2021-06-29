@@ -41,7 +41,7 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 
 ### Übersetzung
 
-vgl. [TEI O5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SACSAL)
+vgl. [TEI P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SACSAL)
 
 ```
 <text>
