@@ -49,13 +49,13 @@ vgl. [TEI O5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SACSA
     <text type="source" xml:lang="lat">
       <body>
         <div>
-          <seg xml:id="s.I.1">...</seg>
+          <seg xml:id="vw1-I.1">...</seg>
         </div>
     </text>
     <text type="translation" xml:lang="de">
       <body>
         <div>
-          <seg corresp="s.I.1">...</seg>
+          <seg corresp="vw1-I.1">...</seg>
         </div>
     </text>
   </group>
