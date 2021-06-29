@@ -39,4 +39,23 @@ Im Anhang (z.B. `<back>`) gibt es eine Liste der Zitate/Literaturangaben:
 ...
 ```
 
+### Übersetzung
+
+```
+<text>
+  <group>
+    <text type="source" xml:lang="lat">
+      <body>
+        <div xml:id="s.I.1">...</div>
+    </text>
+    <text type="translation xml:lang="de">
+      <body>
+        <div xml:id="t.I.1">...</div>
+    </text>
+  </group>
+</text>
+```
+
+Kleinere Einheiten kann man mit <seg xml:id="s.I.1.1"> bzw. <seg xml:id="t.I.1.1"> usw auszeichnen. 
+
 
