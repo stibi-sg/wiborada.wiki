@@ -62,6 +62,6 @@ vgl. [TEI P5](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SA.html#SACSA
 </text>
 ```
 
-Kleinere Einheiten kann man mit <seg xml:id="s.I.1.1"> bzw. <seg xml:id="t.I.1.1"> usw auszeichnen. 
+Kleinere Einheiten kann man mit `<seg xml:id="vw1-I.1.1">` bzw. <seg corresp="vw1-I.1.1"> usw auszeichnen. 
 
 
